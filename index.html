@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 
@@ -231,6 +231,25 @@
     <div class="stage__dots" aria-hidden="true"><i></i><i></i><i></i></div>
   </div>
 
+  <div class="guides" id="guides">
+    <div class="section-head">
+      <h2 class="h2">Так гайды выглядят внутри</h2>
+      <p class="lead">Три из раздела “Интерактивные гайды”. Нажми на&nbsp;тему.</p>
+    </div>
+    <div class="guides__row">
+      <div class="gphone" id="gphone">
+        <video class="gv is-on" muted loop playsinline preload="none" poster="assets/guides/gid-ja-nein-fragen-1.webp" width="540" height="1168" aria-label="Запись экрана гайда “Ja/Nein-Fragen”"><source src="assets/guides/gid-ja-nein-fragen.mp4" type="video/mp4"></video>
+        <video class="gv" muted loop playsinline preload="none" poster="assets/guides/gid-deutsch-zeiten-1.webp" width="540" height="1168" aria-label="Запись экрана гайда “Все времена”"><source src="assets/guides/gid-deutsch-zeiten.mp4" type="video/mp4"></video>
+        <video class="gv" muted loop playsinline preload="none" poster="assets/guides/gid-praeteritum-malibu-1.webp" width="540" height="1168" aria-label="Запись экрана гайда “Präteritum”"><source src="assets/guides/gid-praeteritum-malibu.mp4" type="video/mp4"></video>
+      </div>
+      <div class="gpicks">
+        <button class="gp is-on" type="button" aria-pressed="true"><img src="assets/guides/gid-ja-nein-fragen-2.webp" alt="" width="360" height="779" loading="lazy"><span class="gp__t"><b>Ja/Nein-Fragen</b><span>Вопрос без вопросительного слова</span></span><i class="gp__bar" aria-hidden="true"></i></button>
+        <button class="gp" type="button" aria-pressed="false"><img src="assets/guides/gid-deutsch-zeiten-2.webp" alt="" width="360" height="779" loading="lazy"><span class="gp__t"><b>Все времена</b><span>За один вечер</span></span><i class="gp__bar" aria-hidden="true"></i></button>
+        <button class="gp" type="button" aria-pressed="false"><img src="assets/guides/gid-praeteritum-malibu-2.webp" alt="" width="360" height="779" loading="lazy"><span class="gp__t"><b>Präteritum</b><span>На пляже</span></span><i class="gp__bar" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+
   <div class="pstats">
     <div class="pstat"><p class="pstat__n"><span data-count="340">340</span>+</p><p>гайдов A0–C1</p></div>
     <div class="pstat"><p class="pstat__n"><span data-count="7500">7500</span>+</p><p>слов с&nbsp;озвучкой</p></div>
@@ -335,6 +354,6 @@
 
 <script src="assets/gsap-bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="js/app.js?v=2"></script>
+<script src="js/app.js?v=3"></script>
 </body>
 </html>

@@ -246,6 +246,51 @@
     }
   }
 
+  /* ---------- записи гайдов: телефон поворачивается и меняет тему ---------- */
+  const vids = $$('.gv');
+  const picks = $$('.gp');
+  const phone = $('#gphone');
+  let guide = 0;
+  let seen = false;
+  let chosen = false;
+  let last = 0;
+  const sync = () => vids.forEach((v, i) => {
+    v.muted = true;
+    if (!reduce && seen && i === guide) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause();
+  });
+  const swap = (n) => {
+    vids.forEach((v, i) => v.classList.toggle('is-on', i === n));
+    if (vids[n].readyState) vids[n].currentTime = 0;
+    last = 0;
+    sync();
+  };
+  const setGuide = (n) => {
+    if (n === guide) return;
+    guide = n;
+    picks.forEach((b, i) => { b.classList.toggle('is-on', i === n); b.setAttribute('aria-pressed', String(i === n)); b.style.setProperty('--p', 0); });
+    if (!motion) { swap(n); return; }
+    gsap.killTweensOf(phone, 'rotationY');
+    gsap.to(phone, { rotationY: 90, duration: 0.25, ease: 'power1.in', onComplete: () => {
+      swap(guide);
+      gsap.fromTo(phone, { rotationY: -90 }, { rotationY: 0, duration: 0.7, ease: 'back.out(1.4)' });
+    } });
+  };
+  picks.forEach((b, i) => b.addEventListener('click', () => { chosen = true; setGuide(i); }));
+  vids.forEach((v, i) => v.addEventListener('timeupdate', () => {
+    if (i !== guide || !v.duration) return;
+    const t = v.currentTime;
+    picks[i].style.setProperty('--p', (t / v.duration).toFixed(3));
+    if (!chosen && last > v.duration - 1.5 && t < 1) { setGuide((i + 1) % vids.length); return; }
+    last = t;
+  }));
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; sync(); }, { threshold: 0.25 }).observe(phone);
+  }
+  if (motion) {
+    gsap.from(phone, { y: 90, rotate: -7, scale: 0.86, ease: 'none', scrollTrigger: { trigger: '.guides__row', start: 'top 96%', end: 'top 42%', scrub: 0.4 } });
+    gsap.from(picks, { x: 60, opacity: 0, duration: 0.6, stagger: 0.12, ease: 'back.out(1.5)', clearProps: 'transform,opacity', scrollTrigger: { trigger: '.gpicks', start: 'top 92%' } });
+  }
+
   /* ---------- 9. счетчики и иконки, которые рисуют себя ---------- */
   if (motion) {
     $$('[data-count]').forEach((el) => {
