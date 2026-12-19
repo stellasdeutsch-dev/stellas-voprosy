@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Вопросы и времена в немецком: все таблицы | Stellas</title>
-<meta name="description" content="Пять таблиц из рилса: 15 вопросов, 19 глаголов в трех временах, схема времен и формулы. Читай на странице или скачай PDF.">
+<meta name="description" content="Пять таблиц из рилса одним PDF: 15 вопросов, 19 глаголов в трех временах, схема времен и 12 формул.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
@@ -31,9 +31,9 @@
     </a>
     <nav class="nav__links" aria-label="Разделы">
       <a href="#fragen">Вопросы</a>
-      <a href="#verben">Глаголы</a>
-      <a href="#zeiten">Времена</a>
-      <a href="#formeln">Формулы</a>
+      <a href="#formeln">Времена</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#pricing">Тарифы</a>
     </nav>
     <div class="nav__actions">
       <a class="btn btn--ghost btn--sm" href="assets/Stellas_voprosy_i_vremena.pdf" download aria-label="Скачать PDF"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 25h12M18 33h12"/></svg>PDF</a>
@@ -46,424 +46,231 @@
 
 <section class="hero" data-name="Первый экран">
   <div class="hero__stage">
-    <div class="widget w-rule" aria-hidden="true">
-      <span class="w-rule__label">вчера</span>
-      <span class="w-rule__main">gehe → <b class="c-past">bin gegangen</b></span>
-    </div>
+    <div class="widget w-rule" aria-hidden="true"><span class="w-rule__label">вчера</span><span class="w-rule__main">gehe → <b class="c-past">bin gegangen</b></span></div>
     <div class="widget w-circle w-circle--akk" aria-hidden="true"><span>Wo?</span></div>
     <div class="widget w-circle w-circle--dat" aria-hidden="true"><span>Wann?</span></div>
     <div class="widget w-prep" aria-hidden="true"><span class="w-prep__chip">seit</span><span>+ Präsens</span></div>
-    <div class="widget w-bars" aria-hidden="true">
-      <span class="w-bars__title">строк в таблицах</span>
-      <div class="w-bars__row"><i style="--h:32%"></i><i style="--h:100%"></i><i style="--h:63%"></i><i style="--h:63%"></i><i style="--h:79%"></i></div>
-      <span class="w-bars__foot">6, 19, 12, 12 и 15</span>
-    </div>
     <div class="widget w-sentence" aria-hidden="true">Was <b class="c-past">hast</b> du <b class="c-past">gemacht</b>?</div>
-
     <div class="hero__content">
       <h1 class="hero__title" data-split>Вопросы и времена</h1>
-      <p class="hero__sub">Все пять таблиц из рилса: 15&nbsp;вопросов, 19&nbsp;глаголов и&nbsp;времена с&nbsp;формулами.</p>
+      <p class="hero__sub">Все пять таблиц из рилса в&nbsp;одном PDF. Самое нужное прямо здесь.</p>
       <div class="hero__cta">
-        <a class="btn btn--dark" href="#fragen">Открыть таблицы</a>
-        <a class="btn btn--light" href="assets/Stellas_voprosy_i_vremena.pdf" download><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 25h12M18 33h12"/></svg>Скачать PDF</a>
+        <a class="btn btn--dark" href="assets/Stellas_voprosy_i_vremena.pdf" download><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 25h12M18 33h12"/></svg>Скачать PDF</a>
+        <a class="btn btn--ghost" href="#fragen">Смотреть</a>
       </div>
     </div>
   </div>
-
   <div class="screen-wrap">
     <div class="screen" id="heroScreen">
       <div class="screen__bar">
         <span class="screen__dots"><i></i><i></i><i></i></span>
-        <span class="screen__tabs"><b>arbeiten</b><span>spielen</span><span>gehen</span></span>
+        <span class="screen__tabs" role="group" aria-label="Глагол"><button class="is-on" lang="de">arbeiten</button><button lang="de">spielen</button><button lang="de">gehen</button></span>
       </div>
-      <p class="screen__hello">Один глагол, три дня</p>
+      <div class="axis" aria-hidden="true"><i class="axis__line"></i><i class="axis__tick"></i><i class="axis__tick"></i><i class="axis__tick"></i><span class="axis__run" id="heroRun"><i></i></span></div>
       <div class="screen__cards">
-        <div class="mini mini--dat">
-          <span class="mini__q">Вчера</span>
-          <span class="mini__big" lang="de">habe gearbeitet</span>
-          <span class="mini__case" lang="de">Perfekt</span>
-        </div>
-        <div class="mini">
-          <span class="mini__q">Сегодня</span>
-          <span class="mini__big" lang="de">arbeite</span>
-          <span class="mini__case" lang="de">Präsens</span>
-        </div>
-        <div class="mini mini--akk">
-          <span class="mini__q">Завтра</span>
-          <span class="mini__big" lang="de">werde arbeiten</span>
-          <span class="mini__case" lang="de">Futur I</span>
-        </div>
+        <div class="mini mini--dat"><span class="mini__q">Вчера</span><span class="mini__big" lang="de">habe gearbeitet</span><span class="mini__case" lang="de">Perfekt</span></div>
+        <div class="mini"><span class="mini__q">Сегодня</span><span class="mini__big" lang="de">arbeite</span><span class="mini__case" lang="de">Präsens</span></div>
+        <div class="mini mini--akk"><span class="mini__q">Завтра</span><span class="mini__big" lang="de">werde arbeiten</span><span class="mini__case" lang="de">Futur I</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="stats" id="fragen" data-name="Шесть главных вопросов">
+<section class="ask" id="fragen" data-name="Шесть вопросов">
   <div class="section-head">
-    <h2 class="h2">Шесть главных вопросов</h2>
-    <p class="lead">С них начинается любой разговор. Слово, смысл и пример.</p>
+    <h2 class="h2">6 вопросов из&nbsp;15</h2>
+    <p class="lead">С них начинается любой разговор.</p>
   </div>
-  <div class="stats__grid">
-    <article class="stat stat--a" data-q>
-      <span class="stat__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 33c-5-3-7-7-7-12a14 14 0 0128 0c0 5-2 9-7 12v4H17zM19 43h10"/></svg></span>
-      <h3 class="stat__num" lang="de">Was</h3>
-      <p class="stat__mean">Информация</p>
-      <p class="stat__ex" lang="de"><b>Was</b> ist das?</p>
-      <p class="stat__txt">Спрашиваем о деталях</p>
+  <div class="deck" id="deck">
+    <article class="qc" data-q>
+      <span class="qc__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 33c-5-3-7-7-7-12a14 14 0 0128 0c0 5-2 9-7 12v4H17zM19 43h10"/></svg></span>
+      <h3 class="qc__w" lang="de">Was</h3>
+      <p class="qc__m">Информация</p>
+      <p class="qc__ex" lang="de"><b>Was</b> ist das?</p>
     </article>
-    <article class="stat stat--b" data-q>
-      <span class="stat__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S8 30 8 19a16 16 0 0132 0c0 11-16 25-16 25z"/><circle cx="24" cy="19" r="6"/></svg></span>
-      <h3 class="stat__num" lang="de">Wo</h3>
-      <p class="stat__mean">Место</p>
-      <p class="stat__ex" lang="de"><b>Wo</b> wohnst du?</p>
-      <p class="stat__txt">Спрашиваем о месте</p>
+    <article class="qc" data-q>
+      <span class="qc__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S8 30 8 19a16 16 0 0132 0c0 11-16 25-16 25z"/><circle cx="24" cy="19" r="6"/></svg></span>
+      <h3 class="qc__w" lang="de">Wo</h3>
+      <p class="qc__m">Место</p>
+      <p class="qc__ex" lang="de"><b>Wo</b> wohnst du?</p>
     </article>
-    <article class="stat stat--c" data-q>
-      <span class="stat__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="3"/><path d="M7 19h34M15 5v9M33 5v9M15 27h4M29 27h4M15 34h4"/></svg></span>
-      <h3 class="stat__num" lang="de">Wann</h3>
-      <p class="stat__mean">Время</p>
-      <p class="stat__ex" lang="de"><b>Wann</b> hast du Geburtstag?</p>
-      <p class="stat__txt">Спрашиваем о времени</p>
+    <article class="qc" data-q>
+      <span class="qc__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="3"/><path d="M7 19h34M15 5v9M33 5v9M15 27h4M29 27h4M15 34h4"/></svg></span>
+      <h3 class="qc__w" lang="de">Wann</h3>
+      <p class="qc__m">Время</p>
+      <p class="qc__ex" lang="de"><b>Wann</b> hast du Geburtstag?</p>
     </article>
-    <article class="stat stat--d" data-q>
-      <span class="stat__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="8"/><path d="M9 42c0-9 6-15 15-15s15 6 15 15"/></svg></span>
-      <h3 class="stat__num" lang="de">Wer</h3>
-      <p class="stat__mean">Человек</p>
-      <p class="stat__ex" lang="de"><b>Wer</b> ist dein Lehrer?</p>
-      <p class="stat__txt">Спрашиваем о людях</p>
+    <article class="qc" data-q>
+      <span class="qc__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="8"/><path d="M9 42c0-9 6-15 15-15s15 6 15 15"/></svg></span>
+      <h3 class="qc__w" lang="de">Wer</h3>
+      <p class="qc__m">Человек</p>
+      <p class="qc__ex" lang="de"><b>Wer</b> ist dein Lehrer?</p>
     </article>
-    <article class="stat stat--e" data-q>
-      <span class="stat__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 9h36v25H23l-10 8v-8H6z"/><path d="M20 18a4 4 0 118 1c0 3-4 3-4 6M24 29v0"/></svg></span>
-      <h3 class="stat__num" lang="de">Warum</h3>
-      <p class="stat__mean">Причина</p>
-      <p class="stat__ex" lang="de"><b>Warum</b> kommst du zu spät?</p>
-      <p class="stat__txt">Просим объяснить</p>
+    <article class="qc" data-q>
+      <span class="qc__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 9h36v25H23l-10 8v-8H6z"/><path d="M20 18a4 4 0 118 1c0 3-4 3-4 6M24 29v0"/></svg></span>
+      <h3 class="qc__w" lang="de">Warum</h3>
+      <p class="qc__m">Причина</p>
+      <p class="qc__ex" lang="de"><b>Warum</b> kommst du zu spät?</p>
     </article>
-    <article class="stat stat--f" data-q>
-      <span class="stat__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M31 6a11 11 0 00-10 15L6 36l6 6 15-15A11 11 0 0042 17l-7 4-6-6z"/></svg></span>
-      <h3 class="stat__num" lang="de">Wie</h3>
-      <p class="stat__mean">Способ</p>
-      <p class="stat__ex" lang="de"><b>Wie</b> kocht man Pasta?</p>
-      <p class="stat__txt">Спрашиваем о процессе</p>
+    <article class="qc" data-q>
+      <span class="qc__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M31 6a11 11 0 00-10 15L6 36l6 6 15-15A11 11 0 0042 17l-7 4-6-6z"/></svg></span>
+      <h3 class="qc__w" lang="de">Wie</h3>
+      <p class="qc__m">Способ</p>
+      <p class="qc__ex" lang="de"><b>Wie</b> kocht man Pasta?</p>
     </article>
   </div>
 </section>
 
-<section class="cheat" id="verben" data-name="Глаголы в трех временах">
+<section class="tense" id="formeln" data-name="Предложение в трех временах">
   <div class="section-head">
-    <h2 class="h2">19 глаголов в&nbsp;трех временах</h2>
-    <p class="lead">Переключи время, и формы поменяются. Полная таблица сразу под карточками.</p>
+    <h2 class="h2">Одна фраза, три времени</h2>
   </div>
-  <div class="morph" id="morph">
-    <div class="morph__controls">
-      <div class="seg" role="group" aria-label="Время">
-        <button class="seg__btn" aria-pressed="false" data-t="1">Прошлое</button>
-        <button class="seg__btn is-on" aria-pressed="true" data-t="0">Настоящее</button>
-        <button class="seg__btn" aria-pressed="false" data-t="2">Будущее</button>
-      </div>
+  <div class="builder" id="builder">
+    <div class="road" aria-hidden="true">
+      <i class="road__line"></i><i class="road__fill" id="roadFill"></i>
+      <span class="road__arrow" id="roadArrow"><svg viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
     </div>
-    <div class="morph__grid morph__grid--4"><div class="cell cell--morph" data-v="0"><span class="cell__g" lang="de">gehen</span><span class="cell__art" lang="de">gehe</span><span class="cell__noun" lang="de">ich</span></div><div class="cell cell--morph" data-v="2"><span class="cell__g" lang="de">essen</span><span class="cell__art" lang="de">esse</span><span class="cell__noun" lang="de">ich</span></div><div class="cell cell--morph" data-v="5"><span class="cell__g" lang="de">sehen</span><span class="cell__art" lang="de">sehe</span><span class="cell__noun" lang="de">ich</span></div><div class="cell cell--morph" data-v="10"><span class="cell__g" lang="de">fahren</span><span class="cell__art" lang="de">fahre</span><span class="cell__noun" lang="de">ich</span></div></div>
-    <p class="morph__note" id="morphNote" aria-live="polite">Настоящее: просто форма глагола на ich.</p>
-  </div>
-  <div class="pron">
-    <div class="vtable" role="table" aria-label="Глаголы в настоящем, прошлом и будущем">
-      <div class="vrow vrow--head" role="row"><span role="columnheader">Настоящее</span><span role="columnheader" class="c-past">Прошлое</span><span role="columnheader" class="c-fut">Будущее</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich gehe</span><span role="cell" lang="de" data-l="Прошлое">ich bin gegangen</span><span role="cell" lang="de" data-l="Будущее">ich werde gehen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich komme</span><span role="cell" lang="de" data-l="Прошлое">ich bin gekommen</span><span role="cell" lang="de" data-l="Будущее">ich werde kommen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich esse</span><span role="cell" lang="de" data-l="Прошлое">ich habe gegessen</span><span role="cell" lang="de" data-l="Будущее">ich werde essen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich nehme</span><span role="cell" lang="de" data-l="Прошлое">ich habe genommen</span><span role="cell" lang="de" data-l="Будущее">ich werde nehmen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich gebe</span><span role="cell" lang="de" data-l="Прошлое">ich habe gegeben</span><span role="cell" lang="de" data-l="Будущее">ich werde geben</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich sehe</span><span role="cell" lang="de" data-l="Прошлое">ich habe gesehen</span><span role="cell" lang="de" data-l="Будущее">ich werde sehen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich schreibe</span><span role="cell" lang="de" data-l="Прошлое">ich habe geschrieben</span><span role="cell" lang="de" data-l="Будущее">ich werde schreiben</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich spreche</span><span role="cell" lang="de" data-l="Прошлое">ich habe gesprochen</span><span role="cell" lang="de" data-l="Будущее">ich werde sprechen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich laufe</span><span role="cell" lang="de" data-l="Прошлое">ich bin gelaufen</span><span role="cell" lang="de" data-l="Будущее">ich werde laufen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich trinke</span><span role="cell" lang="de" data-l="Прошлое">ich habe getrunken</span><span role="cell" lang="de" data-l="Будущее">ich werde trinken</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich fahre</span><span role="cell" lang="de" data-l="Прошлое">ich bin gefahren</span><span role="cell" lang="de" data-l="Будущее">ich werde fahren</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich breche</span><span role="cell" lang="de" data-l="Прошлое">ich habe gebrochen</span><span role="cell" lang="de" data-l="Будущее">ich werde brechen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich wähle</span><span role="cell" lang="de" data-l="Прошлое">ich habe gewählt</span><span role="cell" lang="de" data-l="Будущее">ich werde wählen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich beginne</span><span role="cell" lang="de" data-l="Прошлое">ich habe begonnen</span><span role="cell" lang="de" data-l="Будущее">ich werde beginnen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich fliege</span><span role="cell" lang="de" data-l="Прошлое">ich bin geflogen</span><span role="cell" lang="de" data-l="Будущее">ich werde fliegen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich vergesse</span><span role="cell" lang="de" data-l="Прошлое">ich habe vergessen</span><span role="cell" lang="de" data-l="Будущее">ich werde vergessen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich bekomme</span><span role="cell" lang="de" data-l="Прошлое">ich habe bekommen</span><span role="cell" lang="de" data-l="Будущее">ich werde bekommen</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich habe</span><span role="cell" lang="de" data-l="Прошлое">ich habe gehabt</span><span role="cell" lang="de" data-l="Будущее">ich werde haben</span></div>
-      <div class="vrow" role="row" data-verb><span role="cell" lang="de">ich weiß</span><span role="cell" lang="de" data-l="Прошлое">ich habe gewusst</span><span role="cell" lang="de" data-l="Будущее">ich werde wissen</span></div>
+    <div class="seg" role="group" aria-label="Время">
+      <button class="seg__btn" aria-pressed="false" data-t="0">Вчера</button>
+      <button class="seg__btn is-on" aria-pressed="true" data-t="1">Сейчас</button>
+      <button class="seg__btn" aria-pressed="false" data-t="2">Завтра</button>
     </div>
+    <p class="builder__row" lang="de" id="sentence">
+      <span class="tile"><span class="tile__word">Ich</span></span>
+      <span class="tile is-nom" id="tVerb"><span class="tile__word">spiele</span></span>
+      <span class="tile"><span class="tile__word">Fußball</span></span>
+      <span class="tile is-off" id="tEnd"><span class="tile__word">gespielt</span></span>
+    </p>
+    <p class="builder__formula" aria-live="polite"><span class="f" id="formula" lang="de">Subjekt + Verb</span></p>
   </div>
 </section>
 
-<section class="preps" id="zeiten" data-name="Схема времен">
-  <div class="section-head">
-    <h2 class="h2">Схема времен</h2>
-    <p class="lead">Черта посередине значит “сейчас”. Слева от нее прошлое, справа будущее.</p>
+<section class="pdfx" id="pdf" data-name="Полный PDF">
+  <div class="fan" id="fan" aria-hidden="true"><img src="assets/img/pdf-1.webp" alt="" width="420" height="539"><img src="assets/img/pdf-2.webp" alt="" width="420" height="539"><img src="assets/img/pdf-3.webp" alt="" width="420" height="539"><img src="assets/img/pdf-4.webp" alt="" width="420" height="539"><img src="assets/img/pdf-5.webp" alt="" width="420" height="539"></div>
+  <div class="pdfx__text">
+    <h2 class="h2">Остальное в&nbsp;PDF</h2>
+    <p class="lead">15&nbsp;вопросов, 19&nbsp;глаголов, схема времен и&nbsp;12&nbsp;формул. 5&nbsp;страниц, 312&nbsp;КБ.</p>
+    <a class="btn btn--dark btn--xl" href="assets/Stellas_voprosy_i_vremena.pdf" download><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 25h12M18 33h12"/></svg>Скачать PDF</a>
   </div>
-  <div class="preps__grid">
-    <article class="pcard pcard--now">
-      <h3 class="pcard__title">Настоящее</h3>
-      <p class="pcard__day">Сегодня</p>
-      <ul class="tl">
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle cx="48" cy="12" r="5"/></svg><span class="tl__k">Präsens</span><b class="tl__v" lang="de">Ich arbeite</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><path class="seg" d="M40 12h16"/></svg><span class="tl__k">Прямо сейчас</span><b class="tl__v" lang="de">Ich arbeite gerade</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle cx="26" cy="12" r="5"/><path class="dash" d="M34 12h12"/></svg><span class="tl__k">Уже сделано</span><b class="tl__v" lang="de">Ich habe gearbeitet</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><path class="seg" d="M8 12h40"/></svg><span class="tl__k">Давно и до сих пор</span><b class="tl__v" lang="de">Ich arbeite seit Jahren</b></li>
-      </ul>
-    </article>
-    <article class="pcard pcard--past">
-      <h3 class="pcard__title">Прошлое</h3>
-      <p class="pcard__day">Вчера</p>
-      <ul class="tl">
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle cx="28" cy="12" r="5"/></svg><span class="tl__k">Perfekt</span><b class="tl__v" lang="de">Ich habe gearbeitet</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><path class="seg" d="M14 12h20"/></svg><span class="tl__k">Präteritum</span><b class="tl__v" lang="de">Ich arbeitete</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle class="ring" cx="24" cy="12" r="6"/></svg><span class="tl__k">В тот момент</span><b class="tl__v" lang="de">Ich arbeitete gerade</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle cx="10" cy="12" r="5"/><circle class="ring" cx="28" cy="12" r="5"/></svg><span class="tl__k">Plusquamperfekt</span><b class="tl__v" lang="de">Ich hatte gearbeitet</b></li>
-      </ul>
-    </article>
-    <article class="pcard pcard--fut">
-      <h3 class="pcard__title">Будущее</h3>
-      <p class="pcard__day">Завтра</p>
-      <ul class="tl">
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle cx="72" cy="12" r="5"/></svg><span class="tl__k">Futur I</span><b class="tl__v" lang="de">Ich werde arbeiten</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle cx="64" cy="12" r="5"/></svg><span class="tl__k">Обычный план</span><b class="tl__v" lang="de">Ich arbeite morgen</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><path class="dash" d="M52 12h16"/><circle class="ring" cx="76" cy="12" r="6"/></svg><span class="tl__k">Намерение</span><b class="tl__v" lang="de">Ich will arbeiten</b></li>
-        <li data-time><svg class="tl__svg" viewBox="0 0 96 24" aria-hidden="true"><path class="ax" d="M2 12h92M48 5v14"/><circle cx="68" cy="12" r="5"/><path class="ax" d="M84 5v14"/></svg><span class="tl__k">Futur II</span><b class="tl__v" lang="de">Ich werde gearbeitet haben</b></li>
-      </ul>
-    </article>
-  </div>
-</section>
-
-<section class="steps" id="formeln" data-name="Формулы">
-  <div class="section-head">
-    <h2 class="h2">Формулы времен</h2>
-    <p class="lead">Сначала три главные на одном предложении, потом все двенадцать.</p>
-  </div>
-  <div class="steps__pin" id="stepsPin">
-    <div class="builder" aria-hidden="true">
-      <div class="builder__bubble" id="bubble">Präsens</div>
-      <div class="builder__row">
-        <span class="tile"><span class="tile__word">Ich</span><span class="tile__case">Subjekt</span></span>
-        <span class="tile" data-role="verb"><span class="tile__word"><span class="art" id="artVerb">spiele</span></span><span class="tile__case" id="capVerb">Verb</span></span>
-        <span class="tile"><span class="tile__word">Fußball</span><span class="tile__case">что</span></span>
-        <span class="tile" data-role="end"><span class="tile__word"><span class="art" id="artEnd">gespielt</span></span><span class="tile__case" id="capEnd">Partizip II</span></span>
-      </div>
-      <div class="builder__formula is-on"><span class="f" id="formula">Subjekt + Verb</span></div>
-      <div class="builder__progress"><i></i><i></i><i></i></div>
-    </div>
-    <div class="steps__texts">
-      <article class="step is-active">
-        <h3>Сейчас</h3>
-        <p><b lang="de">Ich spiele Fußball.</b> Präsens. Хватает одного глагола.</p>
-      </article>
-      <article class="step">
-        <h3>Уже было</h3>
-        <p><b lang="de">Ich habe Fußball gespielt.</b> Perfekt. Вперед встает haben или sein, а&nbsp;Partizip II уезжает в&nbsp;конец.</p>
-      </article>
-      <article class="step">
-        <h3>Еще будет</h3>
-        <p><b lang="de">Ich werde Fußball spielen.</b> Futur I. Вперед встает werden, а&nbsp;обычный глагол ждет в&nbsp;конце.</p>
-      </article>
-    </div>
-  </div>
-  <div class="fts">
-    <div class="ft ft--now">
-      <h3 class="ft__title">Настоящее время</h3>
-      <div class="frow" data-form><b lang="de">Präsens</b><span class="frow__f" lang="de">Subjekt + Verb</span><span class="frow__e" lang="de">Ich spiele Fußball.</span></div>
-      <div class="frow" data-form><b lang="de">Präsens + gerade</b><span class="frow__f" lang="de">Subjekt + Verb + gerade</span><span class="frow__e" lang="de">Ich spiele gerade Fußball.</span></div>
-      <div class="frow" data-form><b lang="de">Perfekt</b><span class="frow__f" lang="de">haben / sein + Partizip II</span><span class="frow__e" lang="de">Ich habe Fußball gespielt.</span></div>
-      <div class="frow" data-form><b lang="de">Präsens + seit</b><span class="frow__f" lang="de">Subjekt + Verb + seit</span><span class="frow__e" lang="de">Ich spiele seit 2 Stunden.</span></div>
-    </div>
-    <div class="ft ft--past">
-      <h3 class="ft__title">Прошедшее время</h3>
-      <div class="frow" data-form><b lang="de">Präteritum</b><span class="frow__f" lang="de">Verb + -te</span><span class="frow__e" lang="de">Ich spielte Fußball.</span></div>
-      <div class="frow" data-form><b lang="de">Präteritum + gerade</b><span class="frow__f" lang="de">Verb + -te + gerade</span><span class="frow__e" lang="de">Ich spielte gerade Fußball.</span></div>
-      <div class="frow" data-form><b lang="de">Perfekt</b><span class="frow__f" lang="de">haben / sein + Partizip II</span><span class="frow__e" lang="de">Ich habe gestern gespielt.</span></div>
-      <div class="frow" data-form><b lang="de">Plusquam&shy;perfekt</b><span class="frow__f" lang="de">hatte / war + Partizip II</span><span class="frow__e" lang="de">Ich hatte gespielt, bevor er kam.</span></div>
-    </div>
-    <div class="ft ft--fut">
-      <h3 class="ft__title">Будущее время</h3>
-      <div class="frow" data-form><b lang="de">Futur I</b><span class="frow__f" lang="de">werden + Infinitiv</span><span class="frow__e" lang="de">Ich werde Fußball spielen.</span></div>
-      <div class="frow" data-form><b lang="de">Präsens + morgen</b><span class="frow__f" lang="de">Subjekt + Verb + morgen</span><span class="frow__e" lang="de">Ich spiele morgen Fußball.</span></div>
-      <div class="frow" data-form><b lang="de">wollen</b><span class="frow__f" lang="de">wollen + Infinitiv</span><span class="frow__e" lang="de">Ich will Fußball spielen.</span></div>
-      <div class="frow" data-form><b lang="de">Futur II</b><span class="frow__f" lang="de">werden + Partizip II + haben / sein</span><span class="frow__e" lang="de">Ich werde gespielt haben.</span></div>
-    </div>
-    <p class="fts__note">Окончание <b>-te</b> берут правильные глаголы. У&nbsp;неправильных меняется корень: <span lang="de">gehen, ich ging</span>.</p>
-  </div>
-</section>
-
-<section class="cheat" id="liste" data-name="Полный список вопросов">
-  <div class="section-head">
-    <h2 class="h2">Полный список: 15&nbsp;вопросов</h2>
-    <p class="lead">Те же шесть и еще девять, с которыми разговор не заканчивается на “Wie geht’s”.</p>
-  </div>
-  <div class="morph__grid morph__grid--15">
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="8"/><path d="M9 42c0-9 6-15 15-15s15 6 15 15"/></svg><span class="cell__g">человек</span></span><h3 class="cell__art" lang="de">Wer</h3><p class="cell__noun" lang="de"><b>Wer</b> ist deine beste Freundin?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7C14 7 6 14 6 24s8 17 17 17c4 0 4-3 3-6-1-4 2-6 6-6h5c3 0 5-2 5-6 0-9-8-16-18-16z"/><circle cx="15" cy="22" r="2"/><circle cx="22" cy="15" r="2"/><circle cx="31" cy="17" r="2"/></svg><span class="cell__g">выбор</span></span><h3 class="cell__art" lang="de">Welche</h3><p class="cell__noun" lang="de"><b>Welche</b> Farbe magst du?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44S8 30 8 19a16 16 0 0132 0c0 11-16 25-16 25z"/><circle cx="24" cy="19" r="6"/></svg><span class="cell__g">место</span></span><h3 class="cell__art" lang="de">Wo</h3><p class="cell__noun" lang="de"><b>Wo</b> wohnst du?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-5-4-11-4-16-3v29c5-1 11-1 16 3 5-4 11-4 16-3V9c-5-1-11-1-16 3zM24 12v29"/></svg><span class="cell__g">чье это</span></span><h3 class="cell__art" lang="de">Wessen</h3><p class="cell__noun" lang="de"><b>Wessen</b> Buch ist das?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42S5 30 5 17c0-11 14-14 19-4 5-10 19-7 19 4 0 13-19 25-19 25z"/></svg><span class="cell__g">как</span></span><h3 class="cell__art" lang="de">Wie</h3><p class="cell__noun" lang="de"><b>Wie</b> geht es dir heute?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 33c-5-3-7-7-7-12a14 14 0 0128 0c0 5-2 9-7 12v4H17zM19 43h10"/></svg><span class="cell__g">вещь, идея</span></span><h3 class="cell__art" lang="de">Was</h3><p class="cell__noun" lang="de"><b>Was</b> machst du?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 9h36v25H23l-10 8v-8H6z"/><path d="M20 18a4 4 0 118 1c0 3-4 3-4 6M24 29v0"/></svg><span class="cell__g">причина</span></span><h3 class="cell__art" lang="de">Warum</h3><p class="cell__noun" lang="de"><b>Warum</b> kommst du zu spät?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="3"/><path d="M7 19h34M15 5v9M33 5v9M15 27h4M29 27h4M15 34h4"/></svg><span class="cell__g">время</span></span><h3 class="cell__art" lang="de">Wann</h3><p class="cell__noun" lang="de"><b>Wann</b> hast du Geburtstag?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 41h34V26H7zM7 33c6 4 6-3 11 0s6 3 12 0 6 3 11 0M24 26V16M24 11c-3-3 0-5 0-7 0 2 3 4 0 7z"/></svg><span class="cell__g">возраст</span></span><h3 class="cell__art" lang="de">Wie alt</h3><p class="cell__noun" lang="de"><b>Wie alt</b> bist du?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 18h30l-4 23H13zM9 18l5-9h20l5 9M18 27l12 6M30 27l-12 6"/></svg><span class="cell__g">сколько, нельзя посчитать</span></span><h3 class="cell__art" lang="de">Wie viel</h3><p class="cell__noun" lang="de"><b>Wie viel</b> Zucker brauchst du?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="16" r="7"/><circle cx="33" cy="16" r="7"/><path d="M4 41c0-9 5-14 12-14 4 0 6 1 8 4 2-3 5-4 9-4 7 0 11 5 11 14"/></svg><span class="cell__g">сколько, можно посчитать</span></span><h3 class="cell__art" lang="de">Wie viele</h3><p class="cell__noun" lang="de"><b>Wie viele</b> Schüler sind in der Klasse?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 15l8 6-3 9H19l-3-9zM24 7v8M32 21l8-3M29 30l5 8M19 30l-5 8M16 21l-8-3"/></svg><span class="cell__g">как часто</span></span><h3 class="cell__art" lang="de">Wie oft</h3><p class="cell__noun" lang="de"><b>Wie oft</b> machst du Sport?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19v10h8l18 10V9L14 19zM38 17c4 4 4 10 0 14"/></svg><span class="cell__g">какой, описание</span></span><h3 class="cell__art" lang="de">Was für</h3><p class="cell__noun" lang="de"><b>Was für</b> Musik magst du?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><span class="cell__g">во сколько</span></span><h3 class="cell__art" lang="de">Um wie viel Uhr</h3><p class="cell__noun" lang="de"><b>Um wie viel Uhr</b> fährt der Zug?</p></div>
-    <div class="cell" data-full><span class="cell__top"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h24M12 43h24M15 5c0 11 18 13 18 19S15 32 15 43M33 5c0 11-18 13-18 19s18 8 18 19"/></svg><span class="cell__g">как долго</span></span><h3 class="cell__art" lang="de">Wie lange</h3><p class="cell__noun" lang="de"><b>Wie lange</b> dauert das?</p></div>
-  </div>
-  <div class="notion pdfcard" id="pdf">
-    <div class="notion__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 25h12M18 33h12"/></svg></div>
-    <p><b>Вопросы и времена</b> Все пять таблиц одним файлом. PDF, 5&nbsp;страниц, 302&nbsp;КБ.</p>
-    <a class="btn btn--dark" href="assets/Stellas_voprosy_i_vremena.pdf" download><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5h18l9 9v29H11zM29 5v9h9M18 25h12M18 33h12"/></svg>Скачать PDF</a>
-  </div>
-</section>
-
-<section class="reveal-block" data-name="Переход к рекламе">
-  <p class="reveal" data-reveal>Вопрос ты теперь задашь. А потом тебе ответят. Быстро, по-немецки и без таблицы перед глазами. И ты, скорее всего, просто кивнешь.</p>
 </section>
 
 <section class="platform" id="platform" data-name="Платформа">
   <div class="section-head">
-    <h2 class="h2">“Ja, ja, genau”. А&nbsp;что сказали?</h2>
-    <p class="lead">Представь три обычных дня. Ты спрашиваешь правильно. Тебе отвечают. Дальше вот так.</p>
-  </div>
-  <div class="scenes">
-    
-      <article class="trap ">
-        <div class="trap__top"><span class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="13" r="6"/><circle cx="10" cy="19" r="5"/><circle cx="38" cy="19" r="5"/><path d="M13 41c0-8 4-14 11-14s11 6 11 14zM3 38c0-6 2-10 7-10M45 38c0-6-2-10-7-10"/></svg>Детский сад</span><span class="pill pill--dat" lang="de">Perfekt</span></div>
-        <p class="trap__de" lang="de">Er hat heute nichts gegessen.</p>
-        <p class="trap__you"><span>Ты:</span> <b lang="de">Super, danke!</b></p>
-        <p class="trap__note">Воспитательница сказала, что ребенок сегодня ничего не&nbsp;ел. А&nbsp;ты благодаришь и&nbsp;улыбаешься.</p>
-      </article>
-    
-      <article class="trap ">
-        <div class="trap__top"><span class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="36" height="25" rx="3"/><path d="M17 15V9h14v6M6 26h36"/></svg>Работа</span><span class="pill pill--akk" lang="de">Präsens + morgen</span></div>
-        <p class="trap__de" lang="de">Wir fangen morgen um sechs an.</p>
-        <p class="trap__you"><span>Ты:</span> <b lang="de">Ja, okay!</b></p>
-        <p class="trap__note">Завтра начинаете в&nbsp;шесть. Утром выяснится, что услышать “morgen” мало.</p>
-      </article>
-    
-      <article class="trap ">
-        <div class="trap__top"><span class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42S5 30 5 17c0-11 14-14 19-4 5-10 19-7 19 4 0 13-19 25-19 25z"/></svg>Врач</span><span class="pill pill--ink" lang="de">Präsens + seit</span></div>
-        <p class="trap__de" lang="de">Seit wann haben Sie die Schmerzen?</p>
-        <p class="trap__you"><span>Ты:</span> <b lang="de">Ja, ja.</b></p>
-        <p class="trap__note">Врач спросил, с&nbsp;какого времени болит. Он&nbsp;ждет срок, а&nbsp;получает “да, да”.</p>
-      </article>
+    <h2 class="h2">Спросить ты умеешь. А&nbsp;понять ответ?</h2>
+    <p class="lead">Представь три обычных дня.</p>
   </div>
 
-  <div class="pains">
+  <div class="nod" id="nod">
+    <div class="nod__cards">
+      <article class="ncard ncard--1">
+        <p class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="13" r="6"/><circle cx="10" cy="19" r="5"/><circle cx="38" cy="19" r="5"/><path d="M13 41c0-8 4-14 11-14s11 6 11 14zM3 38c0-6 2-10 7-10M45 38c0-6-2-10-7-10"/></svg>Детский сад</p>
+        <p class="ncard__de" lang="de"><span class="nw">Er</span> <span class="nw">hat</span> <span class="nw nw--hit">heute</span> <span class="nw">nichts</span> <span class="nw">gegessen.</span></p>
+        <div class="ncard__me"><svg class="face" viewBox="0 0 64 64" aria-hidden="true"><circle class="face__skin" cx="32" cy="32" r="29"/><circle cx="23" cy="28" r="3.4"/><circle cx="41" cy="28" r="3.4"/><path d="M20 40c6 7 18 7 24 0"/></svg><p class="bub" lang="de">Super, danke!</p></div>
+        <p class="ncard__note">Ребенок сегодня ничего не&nbsp;ел. А&nbsp;ты говоришь “супер”.</p>
+      </article>
+      <article class="ncard ncard--2">
+        <p class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="36" height="25" rx="3"/><path d="M17 15V9h14v6M6 26h36"/></svg>Работа</p>
+        <p class="ncard__de" lang="de"><span class="nw">Wir</span> <span class="nw">fangen</span> <span class="nw nw--hit">morgen</span> <span class="nw">um</span> <span class="nw">sechs</span> <span class="nw">an.</span></p>
+        <div class="ncard__me"><svg class="face" viewBox="0 0 64 64" aria-hidden="true"><circle class="face__skin" cx="32" cy="32" r="29"/><circle cx="23" cy="28" r="3.4"/><circle cx="41" cy="28" r="3.4"/><path d="M20 40c6 7 18 7 24 0"/></svg><p class="bub" lang="de">Ja, okay!</p></div>
+        <p class="ncard__note">Завтра начинаете в&nbsp;шесть. Долетело только “завтра”.</p>
+      </article>
+      <article class="ncard ncard--3">
+        <p class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42S5 30 5 17c0-11 14-14 19-4 5-10 19-7 19 4 0 13-19 25-19 25z"/></svg>Врач</p>
+        <p class="ncard__de" lang="de"><span class="nw">Seit</span> <span class="nw">wann</span> <span class="nw">haben</span> <span class="nw">Sie</span> <span class="nw">die</span> <span class="nw nw--hit">Schmerzen?</span></p>
+        <div class="ncard__me"><svg class="face" viewBox="0 0 64 64" aria-hidden="true"><circle class="face__skin" cx="32" cy="32" r="29"/><circle cx="23" cy="28" r="3.4"/><circle cx="41" cy="28" r="3.4"/><path d="M20 40c6 7 18 7 24 0"/></svg><p class="bub" lang="de">Ja, ja.</p></div>
+        <p class="ncard__note">Врач спросил, с&nbsp;какого времени болит. Он&nbsp;ждет срок.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="pile" id="pile">
     <h3 class="h3">Один кивок забудется. Привычка кивать нет</h3>
-    <div class="pains__grid">
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 9h36v25H23l-10 8v-8H6zM18 16l12 12M30 16L18 28"/></svg></span><p><b>Ты перестаешь спрашивать</b> Какой смысл задавать вопрос, если ответ все равно пролетит мимо.</p></div>
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h8l4 11-6 4c2 5 5 8 9 10l4-6 11 4v8c0 3-2 5-5 5C20 41 7 27 7 11c0-3 2-5 5-5z"/></svg></span><p><b>За тебя звонят другие</b> Подруга, коллега, ребенок после школы. Про твой прием у&nbsp;врача знает вся семья.</p></div>
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24s8-13 20-13 20 13 20 13-8 13-20 13S4 24 4 24zM8 41L40 7"/></svg></span><p><b>Ты соглашаешься вслепую</b> На смену, на дату, на условия. На что именно, узнаешь потом.</p></div>
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-5-4-11-4-16-3v29c5-1 11-1 16 3 5-4 11-4 16-3V9c-5-1-11-1-16 3zM24 12v29"/></svg></span><p><b>Таблицы копятся, а&nbsp;толку мало</b> На бумаге hat gegessen понятно. В&nbsp;живой речи это полсекунды, и&nbsp;фраза уже закончилась.</p></div>
+    <div class="pile__grid">
+      <div class="note note--1"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 9h36v25H23l-10 8v-8H6zM18 16l12 12M30 16L18 28"/></svg><p>Перестаешь спрашивать</p></div>
+      <div class="note note--2"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 6h8l4 11-6 4c2 5 5 8 9 10l4-6 11 4v8c0 3-2 5-5 5C20 41 7 27 7 11c0-3 2-5 5-5z"/></svg><p>За&nbsp;тебя звонят другие</p></div>
+      <div class="note note--3"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24s8-13 20-13 20 13 20 13-8 13-20 13S4 24 4 24zM8 41L40 7"/></svg><p>Соглашаешься вслепую</p></div>
+      <div class="note note--4"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-5-4-11-4-16-3v29c5-1 11-1 16 3 5-4 11-4 16-3V9c-5-1-11-1-16 3zM24 12v29"/></svg><p>Таблицы копятся, толку мало</p></div>
+    </div>
+    <p class="reveal reveal--sm" data-reveal>Со стороны кажется, что тебе все понятно. Поэтому никто не повторит медленнее.</p>
+  </div>
+
+  <div class="answer" id="answer">
+    <div class="section-head">
+      <h2 class="h2">Учи вопрос вместе с&nbsp;ответом</h2>
+      <p class="lead">Я вела разговорные клубы и&nbsp;заметила: спросить могут почти все, теряются на ответе.</p>
+    </div>
+    <div class="chat">
+      <article class="talk">
+        <p class="talk__de" lang="de"><span class="talk__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="13" r="6"/><circle cx="10" cy="19" r="5"/><circle cx="38" cy="19" r="5"/><path d="M13 41c0-8 4-14 11-14s11 6 11 14zM3 38c0-6 2-10 7-10M45 38c0-6-2-10-7-10"/></svg></span>Er hat heute nichts gegessen.</p>
+        <div class="talk__flip"><p class="bub bub--no" aria-hidden="true" lang="de">Super, danke!</p><p class="bub bub--ok"><b lang="de">Warum? Hat er etwas getrunken?</b><span>Почему? А&nbsp;он что-нибудь пил?</span></p></div>
+      </article>
+      <article class="talk">
+        <p class="talk__de" lang="de"><span class="talk__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="36" height="25" rx="3"/><path d="M17 15V9h14v6M6 26h36"/></svg></span>Wir fangen morgen um sechs an.</p>
+        <div class="talk__flip"><p class="bub bub--no" aria-hidden="true" lang="de">Ja, okay!</p><p class="bub bub--ok"><b lang="de">Um sechs? Wie lange arbeiten wir?</b><span>В&nbsp;шесть? А&nbsp;сколько работаем?</span></p></div>
+      </article>
+      <article class="talk">
+        <p class="talk__de" lang="de"><span class="talk__ic"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42S5 30 5 17c0-11 14-14 19-4 5-10 19-7 19 4 0 13-19 25-19 25z"/></svg></span>Seit wann haben Sie die Schmerzen?</p>
+        <div class="talk__flip"><p class="bub bub--no" aria-hidden="true" lang="de">Ja, ja.</p><p class="bub bub--ok"><b lang="de">Seit drei Tagen.</b><span>Три дня. Теперь кивает врач.</span></p></div>
+      </article>
     </div>
   </div>
 
-  <div class="origin">
-    <p class="reveal reveal--sm" data-reveal>И самое обидное. Когда ты киваешь, со стороны кажется, что все понятно. Поэтому никто не повторит медленнее.</p>
-  </div>
-
-  <div class="section-head">
-    <h2 class="h2">Учи вопрос вместе с&nbsp;ответом</h2>
-    <p class="lead">Я вела разговорные клубы для тех, кто живет в&nbsp;Австрии, и&nbsp;заметила: спросить могут почти все, а&nbsp;теряются на ответе. Вот те же три дня, когда ответ ты понимаешь.</p>
-  </div>
-  <div class="scenes">
-    
-      <article class="trap trap--ok">
-        <div class="trap__top"><span class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="13" r="6"/><circle cx="10" cy="19" r="5"/><circle cx="38" cy="19" r="5"/><path d="M13 41c0-8 4-14 11-14s11 6 11 14zM3 38c0-6 2-10 7-10M45 38c0-6-2-10-7-10"/></svg>Детский сад</span><span class="pill pill--dat" lang="de">Warum?</span></div>
-        <p class="trap__de" lang="de">Er hat heute nichts gegessen.</p>
-        <p class="trap__you"><span>Ты:</span> <b lang="de">Warum? Hat er etwas getrunken?</b></p>
-        <p class="trap__note">Почему? А&nbsp;он что-нибудь пил?</p>
-      </article>
-    
-      <article class="trap trap--ok">
-        <div class="trap__top"><span class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="36" height="25" rx="3"/><path d="M17 15V9h14v6M6 26h36"/></svg>Работа</span><span class="pill pill--akk" lang="de">Wie lange?</span></div>
-        <p class="trap__de" lang="de">Wir fangen morgen um sechs an.</p>
-        <p class="trap__you"><span>Ты:</span> <b lang="de">Um sechs? Wie lange arbeiten wir?</b></p>
-        <p class="trap__note">В&nbsp;шесть? А&nbsp;сколько работаем?</p>
-      </article>
-    
-      <article class="trap trap--ok">
-        <div class="trap__top"><span class="trap__place"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 42S5 30 5 17c0-11 14-14 19-4 5-10 19-7 19 4 0 13-19 25-19 25z"/></svg>Врач</span><span class="pill pill--ink" lang="de">Seit wann?</span></div>
-        <p class="trap__de" lang="de">Seit wann haben Sie die Schmerzen?</p>
-        <p class="trap__you"><span>Ты:</span> <b lang="de">Seit drei Tagen.</b></p>
-        <p class="trap__note">Три дня. Врач кивает. Теперь кивает он.</p>
-      </article>
-  </div>
-
-  <div class="features" id="features">
-    <article class="feature" data-feature>
-      <div class="feature__text">
-        <h3>Время слышно с&nbsp;первого глагола</h3>
-        <p>На платформе Stellas 340+ гайдов от A0 до C1: объяснение, видео, упражнения и&nbsp;ответы с&nbsp;разбором. Времена глаголов там стоят отдельным разделом. Проходишь Perfekt и&nbsp;узнаешь его, когда о&nbsp;твоем дне рассказывают другие.</p>
-      </div>
-      <div class="feature__media feature__media--ipad"><img src="assets/img/mockup-ipad.webp" alt="Платформа на планшете: раздел “Грамматика”, времена и формы глаголов" width="1000" height="1386" loading="lazy"></div>
+  <div class="stage" id="stage">
+    <article class="slide slide--ipad">
+      <div class="slide__text"><h3>Время слышно с&nbsp;первого глагола</h3><p>Времена стоят отдельным разделом: объяснение, видео, упражнения и&nbsp;разбор ответов.</p></div>
+      <div class="slide__media"><img src="assets/img/mockup-ipad.webp" alt="Платформа на планшете: раздел “Грамматика”, времена и формы глаголов" width="1000" height="1386"></div>
     </article>
-    <article class="feature" data-feature>
-      <div class="feature__text">
-        <h3>Слова из&nbsp;тех самых ответов</h3>
-        <p>7500+ слов с&nbsp;озвучкой и&nbsp;транскрипцией. Лексика разложена по&nbsp;ситуациям: врач, магазин, работа, звонки. Перед приемом открываешь тему “врач”, слушаешь слова, а&nbsp;карточки напомнят их позже.</p>
-      </div>
-      <div class="feature__media"><img src="assets/img/mockup-macbook.webp" alt="Платформа на ноутбуке: раздел “Лексика” с темами" width="1400" height="849" loading="lazy"></div>
+    <article class="slide slide--mac">
+      <div class="slide__text"><h3>Слова из&nbsp;тех самых ответов</h3><p>Лексика по&nbsp;ситуациям: врач, магазин, работа, звонки. Карточки напомнят.</p></div>
+      <div class="slide__media"><img src="assets/img/mockup-macbook.webp" alt="Платформа на ноутбуке: раздел “Лексика” с темами" width="1400" height="849"></div>
     </article>
-    <article class="feature" data-feature>
-      <div class="feature__text">
-        <h3>Собеседник, которого можно переспросить</h3>
-        <p>Для B1–C1 есть интерактивные гайды в&nbsp;Gemini: текст с&nbsp;переводом по&nbsp;клику, диалоги, тест и&nbsp;чат с&nbsp;ИИ. Ты спрашиваешь, он отвечает. Фраза пролетела мимо? Спроси еще раз. Хоть десять.</p>
-      </div>
-      <div class="feature__media feature__media--full"><img src="assets/img/mockup-iphone.webp" alt="Платформа на двух телефонах: “Грамматика” и “Новая лексика”" width="1400" height="1050" loading="lazy"></div>
+    <article class="slide slide--iphone">
+      <div class="slide__text"><h3>Собеседник, которого можно переспросить</h3><p>Чат с&nbsp;ИИ для B1–C1. Фраза пролетела? Спроси еще раз. Хоть десять.</p></div>
+      <div class="slide__media"><img src="assets/img/mockup-iphone.webp" alt="Платформа на двух телефонах: “Грамматика” и “Новая лексика”" width="1400" height="1050"></div>
     </article>
-  </div>
-
-  <div class="pains pains--more">
-    <h3 class="h3">И чтобы не бросить на полпути</h3>
-    <div class="pains__grid">
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 12l12-5 14 5 12-5v29l-12 5-14-5-12 5zM17 7v29M31 12v29"/></svg></span><p><b>Дорожная карта</b> Отдельно для A0–A2 и&nbsp;для B1–C1. Видно, какая тема следующая.</p></div>
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 41h35M13 41V27M24 41V17M35 41V8"/></svg></span><p><b>Трекер прогресса</b> Отмечаешь пройденное и&nbsp;видишь, сколько уже позади.</p></div>
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="9" width="34" height="30" rx="3"/><path d="M15 9v30M33 9v30M7 19h8M7 29h8M33 19h8M33 29h8M15 24h18"/></svg></span><p><b>Фильмы, книги, подкасты</b> Подобраны по&nbsp;уровням. Здесь ухо привыкает к&nbsp;живым ответам.</p></div>
-      <div class="pain"><span class="pain__n"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 9L3 19l21 10 21-10zM11 23v11c7 6 19 6 26 0V23M45 19v12"/></svg></span><p><b>Экзамены</b> Goethe, telc, DTZ, ÖSD и&nbsp;TestDaF собраны в&nbsp;одном разделе.</p></div>
-    </div>
+    <div class="stage__dots" aria-hidden="true"><i></i><i></i><i></i></div>
   </div>
 
   <div class="pstats">
-    <div class="pstat"><p class="pstat__n"><span data-count="340">340</span>+</p><p>гайдов от A0 до C1</p></div>
-    <div class="pstat"><p class="pstat__n"><span data-count="7500">7500</span>+</p><p>слов с&nbsp;озвучкой и&nbsp;транскрипцией</p></div>
-    <div class="pstat"><p class="pstat__n"><span data-count="100">100</span>+</p><p>студентов прошли через разговорные клубы, из&nbsp;которых выросла платформа</p></div>
+    <div class="pstat"><p class="pstat__n"><span data-count="340">340</span>+</p><p>гайдов A0–C1</p></div>
+    <div class="pstat"><p class="pstat__n"><span data-count="7500">7500</span>+</p><p>слов с&nbsp;озвучкой</p></div>
+    <div class="pstat"><p class="pstat__n"><span data-count="100">100</span>+</p><p>студентов прошли клубы, из&nbsp;которых выросла платформа</p></div>
     <div class="pstat"><p class="pstat__n"><span data-count="5">5</span></p><p>экзаменов: Goethe, telc, DTZ, ÖSD, TestDaF</p></div>
   </div>
-
-  <div class="notion">
-    <div class="notion__icon"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="22" rx="2"/><path d="M4 38h40l-5-7H9z"/></svg></div>
-    <p><b>Открывается там, где тебя спросили.</b> Телефон, планшет, ноутбук. Платформа сделана в&nbsp;Notion, и&nbsp;в&nbsp;его приложении она открывается без интернета.</p>
-  </div>
+  <ul class="perks">
+    <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 12l12-5 14 5 12-5v29l-12 5-14-5-12 5zM17 7v29M31 12v29"/></svg>Дорожная карта</li>
+    <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 41h35M13 41V27M24 41V17M35 41V8"/></svg>Трекер прогресса</li>
+    <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="9" width="34" height="30" rx="3"/><path d="M15 9v30M33 9v30M7 19h8M7 29h8M33 19h8M33 29h8M15 24h18"/></svg>Фильмы, книги, подкасты</li>
+    <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="22" rx="2"/><path d="M4 38h40l-5-7H9z"/></svg>Телефон, планшет, ноутбук</li>
+    <li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v25M13 22l11 11 11-11M8 41h32"/></svg>Офлайн в&nbsp;Notion</li>
+  </ul>
 
   <div class="reviews" id="reviews">
     <h2 class="h2">Они уже отвечают</h2>
     <div class="reviews__grid">
       <figure class="review">
         <img src="assets/img/review-dialogi.webp" alt="Скриншот отзыва о тренажерах с диалогами" width="900" height="341" loading="lazy">
-        <blockquote>“Я по одному из ваших тренажеров подготовилась к&nbsp;встрече, и&nbsp;на&nbsp;встрече действительно были такие вопросы и&nbsp;я&nbsp;смогла на&nbsp;них ответить)”</blockquote>
+        <blockquote>“на&nbsp;встрече действительно были такие вопросы и&nbsp;я&nbsp;смогла на&nbsp;них ответить”</blockquote>
       </figure>
       <figure class="review">
         <img src="assets/img/review-grammatika.webp" alt="Скриншот отзыва о статьях по грамматике" width="601" height="321" loading="lazy">
-        <blockquote>“Особенно мне нравятся статьи про грамматику, всё систематизировано и&nbsp;очень понятно.”</blockquote>
+        <blockquote>“всё систематизировано и&nbsp;очень понятно”</blockquote>
       </figure>
       <figure class="review review--tall">
         <img src="assets/img/review-sistema.webp" alt="Скриншот отзыва о работе с платформой" width="900" height="1288" loading="lazy">
-        <blockquote>“Хоть я&nbsp;сейчас и&nbsp;не&nbsp;в&nbsp;немецкоязычной среде, но я&nbsp;уверен, что для большинства бытовых ситуаций (&nbsp;и&nbsp;не&nbsp;только) - незаменимый помощник!”</blockquote>
+        <blockquote>“незаменимый помощник!”</blockquote>
       </figure>
     </div>
   </div>
 
   <div class="pricing" id="pricing">
     <h2 class="h2 pricing__title">Сколько стоит перестать кивать</h2>
-    <p class="lead pricing__lead">Один платеж, и&nbsp;доступ остается навсегда. Обновления бесплатно. Это не&nbsp;подписка.</p>
+    <p class="lead pricing__lead">Один платеж, доступ навсегда. Это не&nbsp;подписка.</p>
     <div class="pricing__grid">
       <article class="price">
         <h3 class="price__lvl">A0–A2</h3>
         <p class="price__sum">20 €</p>
-        <p class="price__txt">Если пока понимаешь отдельные слова. Начало с&nbsp;нуля, база и&nbsp;первые ответы.</p>
+        <p class="price__txt">Начало с&nbsp;нуля и&nbsp;первые ответы.</p>
         <a class="btn btn--light btn--block" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Выбрать A0–A2</a>
       </article>
       <article class="price price--hot">
@@ -471,8 +278,8 @@
         <h3 class="price__lvl">A0–C1</h3>
         <p class="price__sum">30 € <s>40 €</s></p>
         <ul class="price__list">
-          <li>A0–A2 и&nbsp;B1–C1 вместе, по&nbsp;отдельности выходит 40&nbsp;€</li>
-          <li>Доступ навсегда и&nbsp;все обновления</li>
+          <li>A0–A2 и&nbsp;B1–C1 вместе</li>
+          <li>Все обновления бесплатно</li>
           <li>В&nbsp;подарок A0–A2 на&nbsp;украинском</li>
         </ul>
         <a class="btn btn--accent btn--block" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Забрать все уровни</a>
@@ -480,7 +287,7 @@
       <article class="price">
         <h3 class="price__lvl">B1–C1</h3>
         <p class="price__sum">20 €</p>
-        <p class="price__txt">Если смысл ловишь, а&nbsp;детали теряются. Интерактивные гайды, диалоги и&nbsp;чат с&nbsp;ИИ.</p>
+        <p class="price__txt">Гайды, диалоги и&nbsp;чат с&nbsp;ИИ.</p>
         <a class="btn btn--light btn--block" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Выбрать B1–C1</a>
       </article>
     </div>
@@ -490,35 +297,28 @@
     <h2 class="h2">Теперь твои вопросы</h2>
     <div class="faq__list">
     <div class="faq__item">
-      <button class="faq__q" aria-expanded="false">Was? Что я получу после оплаты?<span class="faq__plus" aria-hidden="true"></span></button>
-      <div class="faq__a"><div><p>Доступ к&nbsp;выбранной платформе в&nbsp;Notion: гайды с&nbsp;видео и&nbsp;упражнениями, слова с&nbsp;озвучкой, дорожную карту, трекер, подборки и&nbsp;раздел с&nbsp;экзаменами.</p></div></div>
+      <button class="faq__q" aria-expanded="false">Was? Что я получу?<span class="faq__plus" aria-hidden="true"></span></button>
+      <div class="faq__a"><div><p>Доступ к&nbsp;платформе в&nbsp;Notion: гайды, слова, дорожную карту, трекер и&nbsp;раздел с&nbsp;экзаменами.</p></div></div>
     </div>
     <div class="faq__item">
-      <button class="faq__q" aria-expanded="false">Wer? Мне подойдет, если я начинаю с нуля?<span class="faq__plus" aria-hidden="true"></span></button>
-      <div class="faq__a"><div><p>Да, бери A0–A2, там старт с&nbsp;нуля. Если хочешь идти дальше B1, сразу смотри A0–C1.</p></div></div>
-    </div>
-    <div class="faq__item">
-      <button class="faq__q" aria-expanded="false">Warum? Таблицы у меня уже есть, зачем платформа?<span class="faq__plus" aria-hidden="true"></span></button>
-      <div class="faq__a"><div><p>Таблица показывает форму. Чтобы узнать ее в&nbsp;чужом ответе, нужны примеры, упражнения и&nbsp;разбор ошибок. Они на&nbsp;платформе.</p></div></div>
+      <button class="faq__q" aria-expanded="false">Wer? Подойдет с нуля?<span class="faq__plus" aria-hidden="true"></span></button>
+      <div class="faq__a"><div><p>Да, бери A0–A2. Хочешь идти дальше, смотри A0–C1.</p></div></div>
     </div>
     <div class="faq__item">
       <button class="faq__q" aria-expanded="false">Wie oft? Платить каждый месяц?<span class="faq__plus" aria-hidden="true"></span></button>
-      <div class="faq__a"><div><p>Нет. Платеж один, доступ навсегда, обновления бесплатно.</p></div></div>
+      <div class="faq__a"><div><p>Нет. Платеж один, доступ навсегда.</p></div></div>
     </div>
     <div class="faq__item">
       <button class="faq__q" aria-expanded="false">Wo? Где это открывать?<span class="faq__plus" aria-hidden="true"></span></button>
-      <div class="faq__a"><div><p>На телефоне, планшете или ноутбуке. В&nbsp;приложении Notion платформа открывается и&nbsp;офлайн.</p></div></div>
-    </div>
-    <div class="faq__item">
-      <button class="faq__q" aria-expanded="false">Wie? Можно сначала спросить?<span class="faq__plus" aria-hidden="true"></span></button>
-      <div class="faq__a"><div><p>Да, напиши в&nbsp;Telegram: <a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">@stellasdeutsch</a>. Там подскажем, какой уровень брать.</p></div></div>
+      <div class="faq__a"><div><p>На телефоне, планшете или ноутбуке. Остались вопросы, напиши в&nbsp;Telegram: <a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">@stellasdeutsch</a>.</p></div></div>
     </div>
     </div>
   </div>
 
   <div class="final" data-name="Финал">
     <h2 class="display display--final" lang="de">Wann fängst du an?</h2>
-    <p class="lead">Последний вопрос на&nbsp;этой странице: когда начнешь? На&nbsp;него кивком не&nbsp;ответить.</p>
+    <p class="final__say" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><b lang="de">Heute!</b></p>
+    <p class="lead">На этот вопрос кивком не&nbsp;ответить.</p>
     <div class="final__cta">
       <a class="btn btn--accent btn--xl" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Получить доступ</a>
       <a class="btn btn--ghost btn--xl" href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">Спросить в Telegram</a>
@@ -533,9 +333,8 @@
   <p>Вопросы по платформе: <a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">@stellasdeutsch</a></p>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/gsap-bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="js/app.js"></script>
+<script src="js/app.js?v=2"></script>
 </body>
 </html>
